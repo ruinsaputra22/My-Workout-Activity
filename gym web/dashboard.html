@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard | My Fitness Center</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body onload="checkLogin(); loadData();">
+
+<header class="dashboard-header">
+  <h1>My Workout Activity</h1>
+  <button onclick="logout()">Logout</button>
+</header>
+
+<section class="crud-box">
+  <h2>Workout CRUD</h2>
+
+  <input type="text" id="activity" placeholder="Workout Name">
+  <input type="number" id="duration" placeholder="Duration (minutes)">
+  <button onclick="addData()">Save</button>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Workout</th>
+        <th>Duration</th>
+        <th>Action</th>
+      </tr>
+    </thead>
+    <tbody id="tableBody"></tbody>
+  </table>
+</section>
+
+<script src="auth.js"></script>
+<script src="crud.js"></script>
+</body>
+</html>
